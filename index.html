@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JobHive</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header><div class="logo">JobHive</div><nav><a href="#">Jobs</a></nav></header>
+<main>
+  <section class="card"><h1>Job application tracker</h1><p>Keep track of applications, statuses, and notes in one place.</p></section>
+  <section class="card row">
+    <form id="jobForm" class="card" style="flex:1">
+      <h2>Add application</h2>
+      <input id="company" placeholder="Company" required>
+      <input id="role" placeholder="Role" required>
+      <select id="status"><option>Applied</option><option>Screen</option><option>Interview</option><option>Offer</option><option>Rejected</option></select>
+      <button type="submit">Save</button>
+    </form>
+    <div class="card" style="flex:2"><h2>Applications <span id="count"></span></h2><div id="jobs"></div></div>
+  </section>
+</main>
+
+<footer>Built by Rick21-bit</footer>
+<script src="app.js"></script>
+</body>
+</html>
